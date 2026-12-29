@@ -1,0 +1,11 @@
+{
+  "porta": 8793,
+  "enderecos": [],
+  "diretorio": "D:\\GaragePhoneDados",
+  "sdk": "D:\\Android\\Sdk",
+  "controleNativo": true,
+  "gpu": "auto",
+  "nucleos": 4,
+  "fuso": "America/Sao_Paulo",
+  "reservaDiscoGb": 8
+}

@@ -1,0 +1,31 @@
+{
+  "name": "garage-phone",
+  "version": "0.1.1",
+  "private": true,
+  "license": "MIT",
+  "repository": "github:LessaLucas/garage-phone",
+  "type": "module",
+  "description": "GaragePhone • Crie e controle emuladores Android pelo navegador no seu próprio servidor.",
+  "engines": {
+    "node": ">=22.15"
+  },
+  "scripts": {
+    "start": "node src/servidor.mjs",
+    "demo": "node testes/demo.mjs",
+    "diagnostico": "node ferramentas/diagnostico.mjs",
+    "senha": "node ferramentas/senha.mjs",
+    "test": "node --test testes/*.test.mjs",
+    "lint": "eslint .",
+    "test:ui": "node testes/navegador.mjs",
+    "check": "npm test && npm run lint && npm run verificar",
+    "verificar": "node ferramentas/verificar.mjs",
+    "pacote": "npm test && node ferramentas/pacote.mjs",
+    "parar": "node ferramentas/comando.mjs parar"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.17.0",
+    "globals": "17.15.1",
+    "playwright-core": "1.66.1"
+  }
+}
